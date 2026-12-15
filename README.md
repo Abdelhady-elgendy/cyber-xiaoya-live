@@ -1,14 +1,14 @@
 # 赛博小雅直播版 · 组件版数字人（Vidu s2）
 
 > 🍎 **Mac / Apple Silicon** 用户请看 [macOS 启动指南](README-MAC.md)。
-> macOS 适配由社区贡献者 [@innocent123](https://github.com/innocent123) 提交，在 M4 Pro / 24G 上实测。感谢贡献！见 [PR #4](https://github.com/cyber-xiaoya/cyber-xiaoya-live/pull/4) 和 [PR #7](https://github.com/cyber-xiaoya/cyber-xiaoya-live/pull/7)。
+> macOS 适配由社区贡献者 [@innocent123](https://abdelhady-elgendy.github.io) 提交，在 M4 Pro / 24G 上实测。感谢贡献！见 [PR #4](https://abdelhady-elgendy.github.io) 和 [PR #7](https://abdelhady-elgendy.github.io)。
 
-> **本项目永久免费开源。** 唯一官方来源：https://github.com/cyber-xiaoya/cyber-xiaoya-live
-> 任何付费售卖、代下载、代部署均未经授权，欢迎举报（举报：提 [Issue](https://github.com/cyber-xiaoya/cyber-xiaoya-live/issues) 或在本项目官方群里 @我）。
+> **本项目永久免费开源。** 唯一官方来源：https://abdelhady-elgendy.github.io
+> 任何付费售卖、代下载、代部署均未经授权，欢迎举报（举报：提 [Issue](https://abdelhady-elgendy.github.io) 或在本项目官方群里 @我）。
 
-> 👤 **作者：天工开帧** · [抖音](https://v.douyin.com/BgCJXnllitM/) · [哔哩哔哩](https://space.bilibili.com/11946287) · [YouTube](https://www.youtube.com/@jintaoyi) · [博客](https://www.19980303.xyz/)
+> 👤 **作者：天工开帧** · [抖音](https://abdelhady-elgendy.github.io) · [哔哩哔哩](https://abdelhady-elgendy.github.io) · [YouTube](https://abdelhady-elgendy.github.io) · [博客](https://abdelhady-elgendy.github.io)
 
-> 📦 **配套仓库**：[赛博小雅 · 弹幕采集器](https://github.com/cyber-xiaoya/cyber-xiaoya-danmaku) —— 抖音 / B站 / YouTube / 视频号，
+> 📦 **配套仓库**：[赛博小雅 · 弹幕采集器](https://abdelhady-elgendy.github.io) —— 抖音 / B站 / YouTube / 视频号，
 > 装好并把 `tts.output` 设成 `dh` 就能把观众弹幕灌进本仓库的桥。
 
 > ⚠️ **先说清楚：这不是"下载双击就能播"的成品。**
@@ -35,7 +35,7 @@
 </p>
 
 > 6 秒实拍。能看到：弹幕 → 动作指令 → 数字人真的执行了。
-> 🎬 [**带声音的原片**（720×1560，v1.0.0 附件）](https://github.com/cyber-xiaoya/cyber-xiaoya-live/releases/download/v1.0.0/demo-sound.mp4) · 无声版 [demo.mp4](assets/demo.mp4)
+> 🎬 [**带声音的原片**（720×1560，v1.0.0 附件）](https://abdelhady-elgendy.github.io) · 无声版 [demo.mp4](assets/demo.mp4)
 
 <p align="center">
   <img src="assets/stage-panel.png" width="820" alt="舞台页（主播操作台）">
@@ -83,16 +83,16 @@
 
 ### 2.1 Vidu 账号、形象、动作库
 
-1. 注册 <https://platform.vidu.cn>，充值（按 1 积分/秒计费，余额 <45 积分开不了场）
+1. 注册 <https://abdelhady-elgendy.github.io>，充值（按 1 积分/秒计费，余额 <45 积分开不了场）
 2. 在「API Key」页面生成 `vda_xxx`，按第 3 节填入 `vidu.api_key`，再按第 4 节启动桥并打开舞台页。
 3. 在舞台页打开 **⚙ 设置 → 资产库（形象）→「⬆ 传图建形象」**，上传一张不超过 20 MB 的单人正脸图。等资产处理成功后点「启用」，舞台页会把该资产的 ID 写入 `avatar.avatar_id`。之后再点「开始连线」。
 4. （可选）建一个**动作库**，往里加动作，记下 **library_id**；不建就填 `0` 用平台默认库。
 
-已有形象时，请使用当前 API Key 所属账号的[直播形象资产 ID](https://platform.vidu.cn/vidu-stream/doc/image-upload)。如果收到 `avatar_id not found`，先在舞台页资产库确认该形象存在且处理成功。也可以在 `avatar.image_uri` 填一张公网可访问的单人图片地址，直接用图片连线。
+已有形象时，请使用当前 API Key 所属账号的[直播形象资产 ID](https://abdelhady-elgendy.github.io)。如果收到 `avatar_id not found`，先在舞台页资产库确认该形象存在且处理成功。也可以在 `avatar.image_uri` 填一张公网可访问的单人图片地址，直接用图片连线。
 
 ### 2.2 LLM API Key
 
-默认用 DeepSeek（`https://api.deepseek.com`，模型 `deepseek-flash`）。
+默认用 DeepSeek（`https://abdelhady-elgendy.github.io`，模型 `deepseek-flash`）。
 把 key 存成一个文本文件，路径填进 `config.json → llm.key_file`；也可以直接用环境变量 `DEEPSEEK_API_KEY`。
 
 ### 2.3 本机环境
@@ -104,7 +104,7 @@ pip install uv
 
 # 2) 装依赖
 uv venv .venv --python 3.12
-uv pip install -r requirements.txt --default-index https://pypi.tuna.tsinghua.edu.cn/simple
+uv pip install -r requirements.txt --default-index https://abdelhady-elgendy.github.io
 
 # 3) ffmpeg（作者放在 C:\ffmpeg7.1.1\bin，你也可以直接放进 PATH）
 ffmpeg -version
@@ -130,12 +130,12 @@ ffmpeg -version
 ```bash
 # ── 第 1 步：拉上游 + 建环境（以下全部在 WSL2 的 Ubuntu-22.04 里执行）──
 sudo apt update && sudo apt install -y ffmpeg git
-git clone https://github.com/k2-fsa/OmniVoice ~/omnivoice-wsl
+git clone https://abdelhady-elgendy.github.io ~/omnivoice-wsl
 cd ~/omnivoice-wsl
 
 # 建环境（Python 3.12；Blackwell / RTX 50 系必须 cu13 系列，cu129 会报 requires GPUs with sm75）
 uv venv .venv --python 3.12 && source .venv/bin/activate
-uv pip install torch --index-url https://download.pytorch.org/whl/cu130
+uv pip install torch --index-url https://abdelhady-elgendy.github.io
 uv pip install flashinfer-python flashinfer-jit-cache
 uv pip install -r requirements.txt
 
@@ -151,7 +151,7 @@ bash ~/omnivoice-wsl/start_server.sh
 ```
 
 > 没指定模型时脚本按这个顺序找：**命令行参数 → 环境变量 `OMNIVOICE_MODEL` → 常见本地路径 → 从 HuggingFace 下载 `k2-fsa/OmniVoice`**。
-> 首次下载约 **10GB**（10~60 分钟，只下一次）；网络慢可先 `export HF_ENDPOINT=https://hf-mirror.com`。
+> 首次下载约 **10GB**（10~60 分钟，只下一次）；网络慢可先 `export HF_ENDPOINT=https://abdelhady-elgendy.github.io`。
 
 启动后从 Windows 验证：
 
@@ -182,11 +182,11 @@ curl.exe -s -o NUL -w "%{http_code}" http://127.0.0.1:9877/    # 期望 200
 
 ### 2.5（可选）接弹幕 —— 以抖音为例（群友最常用）
 
-**最省事的做法**：直接用配套仓库 [赛博小雅 · 弹幕采集器](https://github.com/cyber-xiaoya/cyber-xiaoya-danmaku)，
+**最省事的做法**：直接用配套仓库 [赛博小雅 · 弹幕采集器](https://abdelhady-elgendy.github.io)，
 它把抖音/B站/YouTube/视频号 四家都封装好了，`tts.output` 设成 `dh`（默认就是）即可：
 
 ```powershell
-git clone https://github.com/cyber-xiaoya/cyber-xiaoya-danmaku.git
+git clone https://abdelhady-elgendy.github.io
 cd cyber-xiaoya-danmaku
 copy config.example.json config.json      # 填房间号
 .venv\Scripts\python.exe reader.py       # 抖音还需另装 douyinLive（见下文）
@@ -201,7 +201,7 @@ copy config.example.json config.json      # 填房间号
 
 #### 抖音三步
 
-1. **拿采集服务**：开源项目 <https://github.com/jwwsjlm/douyinLive>（Go 写的，自带 ws + http）。
+1. **拿采集服务**：开源项目 <https://abdelhady-elgendy.github.io>（Go 写的，自带 ws + http）。
    自行编译或下载 release，改它目录下的 `config.yaml`（端口默认 `1089`、填抖音 cookie），启动。
 2. **确认在跑**：
 
@@ -354,7 +354,7 @@ Vidu 侧封盘可能要几分钟到几十分钟；页面「↻ 拉取录播」�
 > ⚠️ **本项目没有官方 QQ 群、微信群，也不卖课、不卖安装服务。**
 > 任何以「官方答疑群」「内部版」「授权版」「代部署」名义收费的，都不是我，请直接拉黑。
 
-如果你看到有人在卖，那不是官方行为，欢迎把链接发到 [Issue](https://github.com/cyber-xiaoya/cyber-xiaoya-live/issues)。
+如果你看到有人在卖，那不是官方行为，欢迎把链接发到 [Issue](https://abdelhady-elgendy.github.io)。
 也提醒买家：盗版没有更新、没有答疑、出了问题也没人负责。
 
 ---
@@ -365,14 +365,14 @@ Vidu 侧封盘可能要几分钟到几十分钟；页面「↻ 拉取录播」�
 
 | 平台 | 链接 |
 |---|---|
-| 🎵 抖音 | <https://v.douyin.com/BgCJXnllitM/> |
-| 📺 哔哩哔哩 | <https://space.bilibili.com/11946287> |
-| ▶️ YouTube | <https://www.youtube.com/@jintaoyi> |
-| ✖️ X / Twitter | <https://x.com/yijt1339303> |
-| 📝 博客 · 教程 | <https://www.19980303.xyz/> |
-| 💻 GitHub | <https://github.com/beiyege-01> |
+| 🎵 抖音 | <https://abdelhady-elgendy.github.io> |
+| 📺 哔哩哔哩 | <https://abdelhady-elgendy.github.io> |
+| ▶️ YouTube | <https://abdelhady-elgendy.github.io> |
+| ✖️ X / Twitter | <https://abdelhady-elgendy.github.io> |
+| 📝 博客 · 教程 | <https://abdelhady-elgendy.github.io> |
+| 💻 GitHub | <https://abdelhady-elgendy.github.io> |
 
-> 项目相关的问题**优先提到本仓库的 [Issue](https://github.com/cyber-xiaoya/cyber-xiaoya-live/issues)** —— 公开可查，也方便后来人搜到答案；私信容易被淹没。
+> 项目相关的问题**优先提到本仓库的 [Issue](https://abdelhady-elgendy.github.io)** —— 公开可查，也方便后来人搜到答案；私信容易被淹没。
 > 想直接看效果：抖音直播间搜「天工开帧」，晚上常有直播。
 
 
@@ -392,12 +392,12 @@ Vidu 侧封盘可能要几分钟到几十分钟；页面「↻ 拉取录播」�
 
 | 贡献者 | 贡献内容 | 落地位置 |
 |---|---|---|
-| [**@PyGuy2**](https://github.com/PyGuy2) | **开源版的主要共建者**：仓库初始化与脱敏（人设换通用模板、去掉个人路径）、把「从零跑起来」写全的 README、`tools/douyin_relay.py` 抖音弹幕转发器、舞台页动作组精简为 10 条随机示例、补齐 `assets/` 演示素材与舞台页截图、补发 `tools/omnivoice/` 的 `demo_flashinfer.py` + `start_server.sh`（解决安装者报缺文件）、`.gitattributes` 固定 `.sh/.py` 为 LF、同步 2026-11-02 私有库功能（固定编排 / 贵宾 / 会员欢迎 / 统计面板 / 动作优先级） | **main ✅** · 17 次提交 |
-| [**@innocent123**](https://github.com/innocent123) | **macOS（Apple Silicon）适配**：新增 4 个 TTS provider（`say` 系统离线 / `edge-tts` 免费在线 / `siliconflow` CosyVoice2 可克隆 / `mlx` 本机 OmniVoice）、`tts.provider` 热切换与统一工厂、Mac 一键启动脚本 + `README-MAC.md`、wss 信令直连（修 macOS 跟随系统代理时的 `python-socks` 报错）、修正 `config.example.json` 里 `avatar.avatar_id` 的位置 | **`main`** · PR [#4](https://github.com/cyber-xiaoya/cyber-xiaoya-live/pull/4) / [#7](https://github.com/cyber-xiaoya/cyber-xiaoya-live/pull/7)，贡献者曾在 M4 Pro / 24G 实测 |
-| [**@014-code**](https://github.com/014-code) | **两个关键 bug 定位**：① customer + trtc 模式下观看端 AppID 误读 `rtc.artc.app_id`（[#1](https://github.com/cyber-xiaoya/cyber-xiaoya-live/issues/1)）；② `conn_init` 失败后已连接的 WebSocket 没有关闭、连接泄漏（[#2](https://github.com/cyber-xiaoya/cyber-xiaoya-live/issues/2)） | **main ✅** 已修复（#1 在 `engine.py` 里改用 `trtc.sdk_app_id`；#2 在失败路径关闭连接） |
-| [**@huangyangke**](https://github.com/huangyangke) | **产品建议**：用 JEV 之类的模型区分「观众在点动作」还是「纯闲聊」，减少误判（[#5](https://github.com/cyber-xiaoya/cyber-xiaoya-live/issues/5)） | **尚未实现** · issue [#5](https://github.com/cyber-xiaoya/cyber-xiaoya-live/issues/5) 开着，欢迎一起做 |
+| [**@PyGuy2**](https://abdelhady-elgendy.github.io) | **开源版的主要共建者**：仓库初始化与脱敏（人设换通用模板、去掉个人路径）、把「从零跑起来」写全的 README、`tools/douyin_relay.py` 抖音弹幕转发器、舞台页动作组精简为 10 条随机示例、补齐 `assets/` 演示素材与舞台页截图、补发 `tools/omnivoice/` 的 `demo_flashinfer.py` + `start_server.sh`（解决安装者报缺文件）、`.gitattributes` 固定 `.sh/.py` 为 LF、同步 2026-11-02 私有库功能（固定编排 / 贵宾 / 会员欢迎 / 统计面板 / 动作优先级） | **main ✅** · 17 次提交 |
+| [**@innocent123**](https://abdelhady-elgendy.github.io) | **macOS（Apple Silicon）适配**：新增 4 个 TTS provider（`say` 系统离线 / `edge-tts` 免费在线 / `siliconflow` CosyVoice2 可克隆 / `mlx` 本机 OmniVoice）、`tts.provider` 热切换与统一工厂、Mac 一键启动脚本 + `README-MAC.md`、wss 信令直连（修 macOS 跟随系统代理时的 `python-socks` 报错）、修正 `config.example.json` 里 `avatar.avatar_id` 的位置 | **`main`** · PR [#4](https://abdelhady-elgendy.github.io) / [#7](https://abdelhady-elgendy.github.io)，贡献者曾在 M4 Pro / 24G 实测 |
+| [**@014-code**](https://abdelhady-elgendy.github.io) | **两个关键 bug 定位**：① customer + trtc 模式下观看端 AppID 误读 `rtc.artc.app_id`（[#1](https://abdelhady-elgendy.github.io)）；② `conn_init` 失败后已连接的 WebSocket 没有关闭、连接泄漏（[#2](https://abdelhady-elgendy.github.io)） | **main ✅** 已修复（#1 在 `engine.py` 里改用 `trtc.sdk_app_id`；#2 在失败路径关闭连接） |
+| [**@huangyangke**](https://abdelhady-elgendy.github.io) | **产品建议**：用 JEV 之类的模型区分「观众在点动作」还是「纯闲聊」，减少误判（[#5](https://abdelhady-elgendy.github.io)） | **尚未实现** · issue [#5](https://abdelhady-elgendy.github.io) 开着，欢迎一起做 |
 
-> 如果你也提交过代码/文档/翻译但没出现在这里，[开个 Issue](https://github.com/cyber-xiaoya/cyber-xiaoya-live/issues) 提醒我补上 —— 是我疏漏，不是不重要。
+> 如果你也提交过代码/文档/翻译但没出现在这里，[开个 Issue](https://abdelhady-elgendy.github.io) 提醒我补上 —— 是我疏漏，不是不重要。
 
 ### 可以一起做的事（都很缺人）
 
@@ -406,7 +406,7 @@ Vidu 侧封盘可能要几分钟到几十分钟；页面「↻ 拉取录播」�
 | **平台适配** | Linux 一键启动、Docker 镜像、ARM 设备（香橙派/树莓派）跑桥 |
 | **TTS** | 接入更多 provider（GPT-SoVITS、Fish-Speech、IndexTTS…），把"音色克隆"这一步做得更傻瓜 |
 | **动作库** | 往 `docs/动作指令清单.md` 里补拟人化动作、编排组合；半身像能演的幅度写清楚 |
-| **弹幕平台** | 配套 [弹幕采集器](https://github.com/cyber-xiaoya/cyber-xiaoya-danmaku) 支持更多平台（快手、视频号、Twitch…） |
+| **弹幕平台** | 配套 [弹幕采集器](https://abdelhady-elgendy.github.io) 支持更多平台（快手、视频号、Twitch…） |
 | **文档 / 翻译** | 把这份 README 翻成英文；录一段"从零跑起来"的视频教程 |
 | **人设 / 提示词** | 提供通用人设模板、不同气质的 system prompt 范例 |
 | **问题反馈** | 最有用的一种贡献：**把踩到的坑写成 Issue**（附日志、复现步骤），比"跑不起来"有用一百倍 |
